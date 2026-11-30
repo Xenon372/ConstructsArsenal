@@ -1,0 +1,13 @@
+{
+  "modifier_id": "construct_arsenal:dehydrating",
+  "text": [
+    {
+      "text": "Slime infestation? Just add salt!"
+    }
+  ],
+  "effects": [
+    "Increases damage to slimes and other slimy mobs",
+    "Multiple levels, each level further increases damage",
+    "Requires 1 upgrade slot per level"
+  ]
+}

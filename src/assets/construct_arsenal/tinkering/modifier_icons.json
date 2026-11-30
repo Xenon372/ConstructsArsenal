@@ -4,5 +4,6 @@
 
   "construct_arsenal:armiger":    ["minecraft:item/iron_sword", "tconstruct:gui/modifiers/plus"],
 
-  "construct_arsenal:disruptive": "construct_arsenal:gui/modifiers/melee/disruptive"
+  "construct_arsenal:disruptive": "construct_arsenal:gui/modifiers/melee/disruptive",
+  "construct_arsenal:dehydrating": "construct_arsenal:gui/modifiers/melee/dehydrating"
 }

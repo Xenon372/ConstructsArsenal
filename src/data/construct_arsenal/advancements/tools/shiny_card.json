@@ -1,21 +1,31 @@
 {
   "parent": "tconstruct:tools/modified",
   "criteria": {
-    "has_modified": {
+    "shiny": {
       "conditions": {
         "items": [
           {
-            "items": [
-              "construct_arsenal:throwing_card"
-            ],
             "type": "tconstruct:tool_stack",
             "predicate": {
-              "type": "tconstruct:has_modifier",
-              "check": "all",
-              "modifier": {
-                "type": "tconstruct:single",
-                "modifier": "tconstruct:shiny"
-              }
+              "type": "mantle:and",
+              "predicates": [
+                {
+                  "type": "tconstruct:has_modifier",
+                  "check": "all",
+                  "modifier": {
+                    "type": "tconstruct:single",
+                    "modifier": "tconstruct:shiny"
+                  }
+                },
+                {
+                  "type": "tconstruct:has_modifier",
+                  "check": "all",
+                  "modifier": {
+                    "type": "tconstruct:single",
+                    "modifier": "construct_arsenal:card_sleeve"
+                  }
+                }
+              ]
             }
           }
         ]
@@ -41,7 +51,7 @@
   },
   "requirements": [
     [
-      "has_modified"
+      "shiny"
     ]
   ],
   "sends_telemetry_event": true

@@ -1,6 +1,7 @@
 {
   "replace": false,
   "values": [
-    "construct_arsenal:disruptive"
+    "construct_arsenal:disruptive",
+    "construct_arsenal:dehydrating"
   ]
 }

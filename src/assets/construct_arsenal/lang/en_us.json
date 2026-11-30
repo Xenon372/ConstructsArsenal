@@ -6,6 +6,11 @@
   "modifier.construct_arsenal.disruptive.description": "Tool does bonus damage against creatures from the End!",
   "modifier.construct_arsenal.disruptive.attack_damage": "Disruptive Damage",
 
+  "modifier.construct_arsenal.dehydrating": "Dehydrating",
+  "modifier.construct_arsenal.dehydrating.flavor": "Just add salt!",
+  "modifier.construct_arsenal.dehydrating.description": "Tool does bonus damage against hydrated creatures!",
+  "modifier.construct_arsenal.dehydrating.attack_damage": "Dehydrating Damage",
+
   "pattern.construct_arsenal.curved_blade": "Curved Blade",
   "item.construct_arsenal.curved_blade": "Curved Blade",
   "item.construct_arsenal.curved_blade_gold_cast": "Curved Blade Gold Cast",
@@ -76,7 +81,7 @@
   "gui.construct_arsenal.brigandine_armor.description": "Brigandine is a variable armor set built from light materials. What it lacks in upgrade slots it makes up for with its traits and defensive potential.",
 
   "advancements.construct_arsenal.tools.shiny_card.title": "Polychrome",
-  "advancements.construct_arsenal.tools.shiny_card.description": "Hex any card",
+  "advancements.construct_arsenal.tools.shiny_card.description": "Hex any sleeved card",
 
   "advancements.construct_arsenal.world.diadem.title": "A Crown of Swords",
   "advancements.construct_arsenal.world.diadem.description": "Acquire a Ruler's Diadem"

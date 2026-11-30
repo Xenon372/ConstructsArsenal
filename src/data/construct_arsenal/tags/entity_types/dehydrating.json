@@ -1,0 +1,38 @@
+{
+  "values": [
+    "minecraft:tadpole",
+    "minecraft:frog",
+    "minecraft:axolotl",
+    "minecraft:slime",
+    "minecraft:ghast",
+    {
+      "id": "minecraft:happy_ghast",
+      "required": false
+    },
+    "minecraft:magma_cube",
+    "tconstruct:sky_slime",
+    "tconstruct:terracube",
+    "tconstruct:sky_slime",
+    "tconstruct:ender_slime",
+    {
+      "id": "twilightforest:maze_slime",
+      "required": false
+    },
+    {
+      "id": "twilightforest:slime_beetle",
+      "required": false
+    },
+    {
+      "id": "twilightforest:carminite_ghastling",
+      "required": false
+    },
+    {
+      "id": "twilightforest:carminite_ghastguard",
+      "required": false
+    },
+    {
+      "id": "twilightforest:ur_ghast",
+      "required": false
+    }
+  ]
+}
